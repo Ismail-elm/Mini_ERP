@@ -1,0 +1,31 @@
+reference;name;price;stock
+RES-10K-0805;Résistance 10kΩ 0805 (x100);1.20;500
+RES-100R-0603;Résistance 100Ω 0603 (x100);0.95;320
+CAP-100NF-SMD;Condensateur 100nF SMD (x50);2.30;410
+CAP-10UF-ELEC;Condensateur électrolytique 10µF 25V;0.45;280
+IND-47UH-SMD;Inductance 47µH SMD;1.80;150
+TRANS-5V-2A;Transformateur 5V 2A;8.50;60
+REG-7805;Régulateur tension LM7805;0.75;200
+MCU-STM32F4;Microcontrôleur STM32F411;6.20;45
+MCU-ESP32;Module WiFi ESP32 WROOM-32;4.90;80
+MCU-ATMEGA328;Microcontrôleur ATmega328P;2.10;120
+DIODE-1N4007;Diode redresseuse 1N4007 (x10);0.60;600
+DIODE-ZENER-5V;Diode Zener 5.1V 0.5W;0.35;350
+LED-RGB-5MM;LED RGB 5mm anode commune;0.25;1000
+TRANS-BC547;Transistor NPN BC547;0.30;500
+TRANS-IRF540;MOSFET N-Channel IRF540N;1.95;90
+OPTO-PC817;Optocoupleur PC817;0.55;220
+CRYS-16MHZ;Quartz 16MHz HC-49S;0.80;180
+CONN-USB-B;Connecteur USB type B femelle;0.65;300
+CONN-RJ45;Connecteur RJ45 blindé;1.10;250
+CONN-DB9-M;Connecteur DB9 mâle;0.90;170
+AFFICH-LCD-16X2;Afficheur LCD 16x2 HD44780;3.40;35
+AFFICH-OLED-128;Écran OLED 128x64 I2C;4.20;25
+CAPT-DHT22;Capteur temp/humidité DHT22;3.80;55
+CAPT-HC-SR04;Capteur ultrason HC-SR04;2.50;70
+CAPT-MPU6050;Accéléromètre gyroscope MPU-6050;3.10;40
+RELAY-5V-10A;Relais 5V 10A SPDT;1.40;130
+FUSE-500MA;Fusible 500mA 5x20mm (x10);0.70;400
+PCB-FR4-10X10;Circuit imprimé vierge FR4 10x10cm;1.60;90
+BATT-LIPO-1S;Batterie LiPo 1S 1000mAh;7.20;30
+CABLE-FFC-10P;Nappe FFC 10 broches 15cm;0.85;200
