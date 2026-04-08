@@ -76,12 +76,3 @@ MCU-ESP32;Module WiFi ESP32 WROOM-32;4.90;80
 
 ---
 
-## 💡 Concepts illustrés
-
-| Concept | Implémentation |
-|---|---|
-| Pattern Repository | Séparation accès données / logique métier |
-| Transactions ACID | `setAutoCommit(false)` + rollback automatique |
-| Intégrité référentielle | Clés étrangères H2 (`order_items → orders, products`) |
-| Vérification de disponibilité | Contrôle du stock avant confirmation de commande |
-| Import de données externes | Lecture et parsing de fichier CSV |
